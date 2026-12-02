@@ -50,3 +50,5 @@ desktop.ini
 # Las presentaciones las referencian con rutas relativas, p. ej.:
 #   url('good_bad_ugly_poster.jpg'), src="thonet%2014.jpg"
 # Si se ignoran, el sitio publicado queda con imagenes rotas.
+# agregado en la reorganizacion (dic 2026)
+.env*
