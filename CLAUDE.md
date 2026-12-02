@@ -13,7 +13,7 @@ Crear presentaciones HTML para clases de economía, publicadas en GitHub Pages. 
 ## Repositorio
 - Repo: `github.com/FelipeVenancio93/clases-economia`
 - URL pública: `felipevenancio93.github.io/clases-economia/`
-- Directorio local: `C:/Users/felip/Desktop/Claude Docencia/`
+- Directorio local: `C:/Users/Felipe Venancio/Claude/2-Docencia/clases-economia/`
 - Cada presentación nueva se commitea, pushea, y se agrega al `index.html`
 
 ## Dos tipos de presentación
